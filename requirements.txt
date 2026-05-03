@@ -1,0 +1,38 @@
+# Data Manipulation & Analysis
+pandas
+numpy
+polars>=0.20.0          # Pour le traitement ultra-rapide des données massives
+
+# Quality & Validation
+pandera>=0.18.0         # Indispensable pour valider le schéma de vos données (Data Contracts)
+pydantic>=2.5.0         # Validation des données pour l'API et la configuration
+
+# Machine Learning Core
+scikit-learn>=1.4.0
+xgboost>=2.1.0
+lightgbm>=4.3.0         # Alternative haute performance à XGBoost
+shap>=0.44.0            # Pour l'interprétabilité des modèles (indispensable en production)
+
+# Optimization & Tuning
+optuna>=3.5.0
+hyperopt>=0.2.7
+
+# Pipeline & Orchestration
+prefect>=2.15.0         # Pour orchestrer le retraining automatique au lieu d'Airflow (plus moderne)
+dvc[s3]>=3.45.0         # Versioning des données et des modèles sur le cloud
+
+# API & Deployment
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+gunicorn>=21.2.0        # Serveur de production pour gérer les requêtes concurrentes
+
+# Model Monitoring & Observability
+prometheus-client>=0.19.0
+evidently>=0.4.15       # LE standard pour tracker la dérive des données (Data Drift) et du modèle
+loguru>=0.7.2           # Logging professionnel pour tracer chaque prédiction
+
+# Utilities & Environment
+python-dotenv>=1.0.1
+joblib>=1.3.2
+black>=24.2.0           # Formatage de code (standard industry)
+pytest>=8.0.0           # Tests unitaires pour garantir que rien ne casse en production
