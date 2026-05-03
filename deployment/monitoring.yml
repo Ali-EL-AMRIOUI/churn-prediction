@@ -6,7 +6,6 @@ datasources:
     url: http://prometheus:9090
     access: proxy
 
-# Config Prometheus
 prometheus:
   scrape_configs:
     - job_name: 'churn-api'

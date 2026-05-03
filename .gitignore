@@ -1,21 +1,15 @@
-# Python
 __pycache__/
 *.pyc
 venv/
 .env
 
-# Data (trop gros)
 data/raw/
 data/processed/*.csv
 !data/processed/.gitkeep
 
-# Models (trop gros)
 models/*.pkl
 !models/.gitkeep
 
-# IDE
 .vscode/
 .idea/
-
-# Jupyter
 .ipynb_checkpoints/
